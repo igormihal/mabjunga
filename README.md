@@ -1,15 +1,15 @@
 # mabjunga.sk
 
-Statická kópia webu [www.mabjunga.sk](https://www.mabjunga.sk) (pôvodne na Wixe), pripravená pre GitHub Pages.
+Jednostránkový web Mab Junga, beží na [igormihal.github.io/mabjunga](https://igormihal.github.io/mabjunga/).
 
-- `index.html` a priečinky podľa adries: verzia pre počítač
-- `m/`: verzia pre mobil, návštevník je na ňu presmerovaný podľa šírky obrazovky
-- `assets/`: obrázky, písma a štýly, `assets/site.js` ovláda menu, formulár a GDPR okno
-- `assets/akcie.json`: akcie na úvodnej stránke, pozvánky sú v `assets/akcie/`, zobrazuje ich `assets/akcie.js` (je v ňom aj odkaz na Google formulár)
-- `embeds/`: vložené prvky (ikony sietí, štítok na úvode, stránka Cesta duše)
+- `index.html`: celá stránka (Domov, O mne, Akcie, Karty, Terapie, Referencie, Kontakt), rovnaká pre počítač aj mobil
+- `assets/web.css`, `assets/web.js`: vzhľad, menu a náhľad kariet
+- `assets/akcie.json`: akcie, pozvánky sú v `assets/akcie/`, zobrazuje ich `assets/akcie.js` (je v ňom aj odkaz na Google formulár)
+- `assets/karty/`: ukážky kariet Cesta duše, predaj je na [cesta-duse.web.app](https://cesta-duse.web.app/)
+- `ochrana-udajov/`: GDPR
+- `m/` a `404.html`: presmerujú staré adresy na úvod
 
-Kontaktný formulár a tlačidlá na nákup a prihlásenie na podujatie otvárajú e-mail na mab.junga@gmail.com.
-Platby, košík, členská sekcia a skupiny fungujú len na Wixe a v tejto kópii nie sú.
+Presná kópia pôvodného webu z Wixu (všetky podstránky) je v histórii, naposledy v commite `52b5a31`.
 
 ## Pridanie akcie
 

@@ -1,4 +1,0 @@
-/* Doplnky k pôvodným štýlom: popup, hláška a rozbaľovacie menu */
-#POPUPS_ROOT[hidden]{display:none!important}
-.site-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:100000;max-width:min(90vw,460px);padding:14px 20px;border-radius:10px;background:#3d2a1d;color:#faf0e5;font:15px/1.45 Montserrat,Arial,sans-serif;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.25)}
-#POPUPS_ROOT{position:fixed;inset:0;z-index:99990;overflow-y:auto;background:rgba(255,255,255,.75)}

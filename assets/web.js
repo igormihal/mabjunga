@@ -1,0 +1,40 @@
+/* Jednostránkový web mabjunga.sk: mobilné menu, zvýraznenie časti v menu, dlhé referencie, náhľad kariet. */
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var vsetky = function (s) { return [].slice.call(document.querySelectorAll(s)); };
+
+  var tlacidlo = $('.menu-tlacidlo'), menu = $('#menu');
+  function otvorMenu(ano) { document.body.classList.toggle('menu-otvorene', ano); tlacidlo.setAttribute('aria-expanded', ano); }
+  tlacidlo.addEventListener('click', function () { otvorMenu(tlacidlo.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) otvorMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') otvorMenu(false); });
+
+  /* Časť, ktorú návštevník práve číta */
+  var odkazy = vsetky('#menu li a'), casti = odkazy.map(function (a) { return $(a.getAttribute('href')); });
+  function oznac() {
+    var y = innerHeight * 0.35, teraz = 0;
+    casti.forEach(function (c, i) { if (c.offsetParent !== null && c.getBoundingClientRect().top <= y) teraz = i; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) teraz = casti.length - 1;
+    odkazy.forEach(function (a, i) { if (i === teraz) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  addEventListener('scroll', oznac, { passive: true }); addEventListener('resize', oznac); oznac();
+
+  /* Dlhé referencie sú skrátené, celé sa otvoria tlačidlom */
+  vsetky('.referencia blockquote').forEach(function (b) {
+    b.classList.add('kratka');
+    if (b.scrollHeight <= b.clientHeight + 8) { b.classList.remove('kratka'); return; }
+    var t = document.createElement('button'); t.type = 'button'; t.className = 'citat'; t.textContent = 'Čítať viac'; t.setAttribute('aria-expanded', 'false');
+    t.addEventListener('click', function () {
+      var kratka = b.classList.toggle('kratka'); t.textContent = kratka ? 'Čítať viac' : 'Zbaliť'; t.setAttribute('aria-expanded', !kratka);
+      if (kratka) b.parentNode.scrollIntoView({ block: 'nearest' });
+    });
+    b.after(t);
+  });
+
+  /* Zväčšenie ukážky karty */
+  var nahlad = $('.nahlad'), obr = nahlad.querySelector('img');
+  vsetky('.ukazka').forEach(function (u) {
+    u.addEventListener('click', function () { var i = u.querySelector('img'); obr.src = i.src; obr.alt = i.alt; nahlad.showModal(); });
+  });
+  nahlad.addEventListener('click', function () { nahlad.close(); });
+})();

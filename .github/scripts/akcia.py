@@ -42,7 +42,7 @@ def polia(telo):
         elif teraz:
             hodnoty[teraz].append(riadok)
     texty = {k: '\n'.join(v).strip() for k, v in hodnoty.items()}
-    return {k: '' if v == '_No response_' else v for k, v in texty.items()}
+    return {k: '' if v.startswith('_No response_') else v for k, v in texty.items()}
 
 
 def datum(text):

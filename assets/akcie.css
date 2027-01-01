@@ -44,9 +44,4 @@
 }
 @media (prefers-reduced-motion:reduce){.akcia{transition:none}}
 
-/* Úvodná stránka: všetky sekcie majú rovnaké pozadie ako vrch stránky */
-#bgLayers_comp-mwm2z1sj>[data-testid=colorUnderlay],#bgLayers_comp-metkukeq>[data-testid=colorUnderlay],#bgLayers_comp-k6bf4740>[data-testid=colorUnderlay],#bgLayers_comp-k6bcqp1w>[data-testid=colorUnderlay],#bgLayers_comp-j9fkar10>[data-testid=colorUnderlay],#comp-lvqcgrn62{background-color:#faf0e5!important}
-#SITE_FOOTER{background-color:#faf0e5}
-#bgMedia_comp-j9fkar10{opacity:1;mix-blend-mode:multiply}
-
 .akcia-okno dd a{color:#8a5f2b;text-decoration:underline}
