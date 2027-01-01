@@ -2,7 +2,7 @@
 
 Jednostránkový web Mab Junga, beží na [igormihal.github.io/mabjunga](https://igormihal.github.io/mabjunga/).
 
-- `index.html`: celá stránka (Domov, Akcie, Karty, Terapie, Referencie, O mne, Kontakt), rovnaká pre počítač aj mobil
+- `index.html`: celá stránka (Domov, Akcie, YouTube, Karty, Terapie, Referencie, O mne, Kontakt), rovnaká pre počítač aj mobil
 - `assets/web.css`, `assets/web.js`: vzhľad, menu a náhľad kariet
 - `assets/akcie.json`: akcie, pozvánky sú v `assets/akcie/`, zobrazuje ich `assets/akcie.js` (je v ňom aj odkaz na Google formulár)
 - `assets/karty/`: ukážky kariet Cesta duše, predaj je na [cesta-duse.web.app](https://cesta-duse.web.app/)
