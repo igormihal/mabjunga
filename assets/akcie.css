@@ -27,7 +27,7 @@
 .akcia-odoslat{width:100%;padding:13px;border:0;border-radius:50px;background:#533212;color:#fffaf5;font:500 16px montserrat,Arial,sans-serif;cursor:pointer}
 .akcia-odoslat:hover{background:#3d2a1d}
 .akcia-okno .akcia-pozn{margin:12px 0 0;font-size:13px;color:#6b5a4a}
-.akcia-google{display:block;width:100%;height:760px;border:0}
+.akcia-google{display:block;width:100%;height:1260px;border:0}
 .akcia-zavri{position:absolute;top:14px;right:16px;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:transparent;color:#533212;font:300 32px/1 Arial,sans-serif;cursor:pointer}
 .akcia-zavri:hover{background:#f6ebe4}
 
@@ -40,5 +40,6 @@
   .akcia-okno{width:calc(100% - 16px);max-height:calc(100% - 16px);font-size:14px}
   .akcia-obsah{grid-template-columns:1fr;gap:20px;padding:24px 18px}
   .akcia-okno h2{font-size:28px}
+  .akcia-google{height:1420px}
 }
 @media (prefers-reduced-motion:reduce){.akcia{transition:none}}
