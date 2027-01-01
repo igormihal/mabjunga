@@ -9,8 +9,8 @@
    uzavrete: true    prihláška sa nezobrazí, ostanú len podrobnosti
    lenEmail: true    prihláška ide vždy na e-mail akcie, aj keď je nastavený Google formulár */
 (function () {
-  var FORMULAR = '';
-  var POLE_AKCIA = '';
+  var FORMULAR = 'https://docs.google.com/forms/d/e/1FAIpQLSdICG-gqIumzhhYTA_PUQylpT9MLEcUhnfytniJOweW_inFkA/viewform';
+  var POLE_AKCIA = 'entry.496903239';
 
   var AKCIE = [
     {
