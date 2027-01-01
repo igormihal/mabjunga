@@ -79,5 +79,23 @@
     "vyska": 1238,
     "email": "mab.junga@gmail.com",
     "koniec": "2027-11-21"
+  },
+  {
+    "issue": 9999,
+    "nazov": "Skúška",
+    "podnadpis": "",
+    "termin": [
+      "1. 1. 2020"
+    ],
+    "miesto": "Online",
+    "cena": "",
+    "popis": [
+      "Skúška"
+    ],
+    "koniec": "2020-01-01",
+    "email": "mab.junga@gmail.com",
+    "sirka": 1069,
+    "vyska": 1350,
+    "obrazok": "akcia-9999-2e09b64c.jpg"
   }
 ]
