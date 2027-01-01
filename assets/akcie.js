@@ -6,6 +6,7 @@
    názov akcie sa potom vyplní sám.
 
    Pri jednotlivej akcii:
+   adresa: '...'      miesto bude odkazom na Google Maps (pri online akcii vynechajte)
    uzavrete: true    prihláška sa nezobrazí, ostanú len podrobnosti
    lenEmail: true    prihláška ide vždy na e-mail akcie, aj keď je nastavený Google formulár */
 (function () {
@@ -18,6 +19,7 @@
       podnadpis: 'Celodenné stretnutie',
       termin: ['16. 1. 2027, 9:30 – 17:00'],
       miesto: 'Ivanka pri Dunaji',
+      adresa: 'Ivanka pri Dunaji, Slovensko',
       cena: '130 € (v cene je celodenné pohostenie, obed, káva a nápoje)',
       popis: ['Pokoj je tvoj prirodzený stav… Navnímaj si, čo si… rozpoznaj, kým nie si…'],
       obrazok: 'v-priestore-bytia.jpg', sirka: 1069, vyska: 1350,
@@ -43,6 +45,7 @@
       podnadpis: 'Seminár, 3 víkendy od piatku do nedele, vhodné aj pre terapeutov',
       termin: ['12. – 14. 2. 2027', '19. – 21. 3. 2027', '23. – 25. 4. 2027'],
       miesto: 'Centrum Lotos, Staroměstské náměstí, Praha',
+      adresa: 'Centrum Lotos, Staroměstské náměstí, Praha',
       cena: '8400 Kč za 1 víkend',
       popis: [
         'Rozkrývanie ilúzie mysle, rozpoznanie stotožnenia s naprogramovaným ja, zvedomenie a opustenie jeho programov a presvedčení, uvoľnenie traumy z tela, zvedomovacie konštalácie, žitie v priestore našej skutočnej podstaty…',
@@ -57,6 +60,7 @@
       podnadpis: 'Seminár, 3 víkendy, vhodné aj pre terapeutov',
       termin: ['24. – 26. 9. 2027', '22. – 24. 10. 2027', '19. – 21. 11. 2027'],
       miesto: 'Centrum U seba, Bratislava',
+      adresa: 'U SEBA, Súkennícka 4, Bratislava',
       cena: '300 € za každý cyklus',
       popis: ['Rozkrývanie ilúzie mysle, rozpoznanie stotožnenia s naprogramovaným ja, zvedomovanie a rozpúšťanie vzorcov, programov a presvedčení, uvoľňovanie traumy z tela, zvedomovacie konštalácie, žitie v jednoduchosti a plnosti svojej skutočnej podstaty, ktorou sme…'],
       obrazok: 'zivot-v-slobode-bratislava.jpg', sirka: 1804, vyska: 1238,
@@ -105,6 +109,12 @@
     [].concat(hodnoty).forEach(function (h) { dl.appendChild(el('dd', '', h)); });
   }
 
+  function naMapu(dd, a) {
+    var o = el('a', '', a.miesto); o.target = '_blank'; o.rel = 'noopener'; o.title = 'Otvoriť v Google Maps';
+    o.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(a.adresa);
+    dd.textContent = ''; dd.appendChild(o);
+  }
+
   function otvor(a) {
     okno.textContent = '';
     var obsah = el('div', 'akcia-obsah');
@@ -115,7 +125,7 @@
     var info = el('div', 'akcia-info');
     var h = el('h2', '', a.nazov); h.id = 'akcia-nadpis'; okno.setAttribute('aria-labelledby', h.id);
     info.appendChild(h); info.appendChild(el('p', 'akcia-podnadpis', a.podnadpis));
-    var dl = el('dl'); udaj(dl, a.termin.length > 1 ? 'Termíny' : 'Termín', a.termin); udaj(dl, 'Miesto', a.miesto); udaj(dl, 'Cena', a.cena);
+    var dl = el('dl'); udaj(dl, a.termin.length > 1 ? 'Termíny' : 'Termín', a.termin); udaj(dl, 'Miesto', a.miesto); if (a.adresa) naMapu(dl.lastChild, a); udaj(dl, 'Cena', a.cena);
     info.appendChild(dl);
     a.popis.forEach(function (t) { info.appendChild(el('p', '', t)); });
     if (a.viac) { var v = el('a', 'akcia-viac', 'Viac o tejto akcii'); v.href = a.viac; info.appendChild(v); }
