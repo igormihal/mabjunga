@@ -3,7 +3,11 @@
    NOVÁ AKCIA: obrázok pozvánky nahrajte do assets/akcie/ a skopírujte jeden blok { ... } nižšie.
    PRIHLÁŠKA:  do FORMULAR vložte odkaz na Google formulár. Kým je prázdny, prihláška otvorí e-mail.
    Ak má formulár otázku s názvom akcie, do POLE_AKCIA patrí jej kód (napr. 'entry.123456789'),
-   názov akcie sa potom vyplní sám. */
+   názov akcie sa potom vyplní sám.
+
+   Pri jednotlivej akcii:
+   uzavrete: true    prihláška sa nezobrazí, ostanú len podrobnosti
+   lenEmail: true    prihláška ide vždy na e-mail akcie, aj keď je nastavený Google formulár */
 (function () {
   var FORMULAR = '';
   var POLE_AKCIA = '';
@@ -30,6 +34,7 @@
         'Platiť je možné po mesiaci alebo za celý kurz naraz.'
       ],
       viac: 'sova/',
+      uzavrete: true,
       obrazok: 'bytie-si-ty.jpg', sirka: 1074, vyska: 900,
       email: 'mab.junga@gmail.com'
     },
@@ -44,6 +49,7 @@
         'Viac informácií dá organizátorka Veronika: prochazkova-v@email.cz. Otázky na Mab: +421 918 231 982.'
       ],
       obrazok: 'zivot-v-slobode-praha.jpg', sirka: 1804, vyska: 1238,
+      lenEmail: true,
       email: 'prochazkova-v@email.cz'
     },
     {
@@ -80,7 +86,7 @@
     AKCIE.slice(i, i + 2).forEach(function (a) {
       var b = el('button', 'akcia'); b.type = 'button'; b.style.setProperty('--pomer', a.sirka / a.vyska);
       b.setAttribute('aria-haspopup', 'dialog');
-      b.appendChild(obrazok(a)); b.appendChild(el('span', 'akcia-tlacidlo', 'Podrobnosti a prihláška'));
+      b.appendChild(obrazok(a)); b.appendChild(el('span', 'akcia-tlacidlo', a.uzavrete ? 'Podrobnosti' : 'Podrobnosti a prihláška'));
       b.addEventListener('click', function () { otvor(a); });
       riadok.appendChild(b);
     });
@@ -117,7 +123,8 @@
 
     var prihlaska = el('div', 'akcia-prihlaska');
     prihlaska.appendChild(el('h3', '', 'Prihláška'));
-    prihlaska.appendChild(FORMULAR ? googleFormular(a) : emailFormular(a));
+    if (a.uzavrete) prihlaska.appendChild(el('p', '', 'Prihlasovanie na túto akciu je uzavreté.'));
+    else prihlaska.appendChild(FORMULAR && !a.lenEmail ? googleFormular(a) : emailFormular(a));
     obsah.appendChild(prihlaska);
     okno.appendChild(obsah);
     document.body.style.overflow = 'hidden';
