@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; background: transparent; }
+  body { padding: 20px 16px; }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-eyebrow .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: #399D57;
+    box-shadow: 0 0 0 4px rgba(57, 157, 87, 0.2);
+    animation: pulse 2.4s ease-in-out infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulse {
+    50% { box-shadow: 0 0 0 7px rgba(57, 157, 87, 0); }
+  }
+  .hero-eyebrow .label {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #727C81;
+    line-height: 1.4;
+  }
+  @media (max-width: 480px) {
+    .hero-eyebrow .label { letter-spacing: 0.1em; font-size: 10px; }
+  }
+</style>
+</head>
+<body>
+  <div class="hero-eyebrow">
+    <span class="dot"></span>
+    <span class="label">Sprevádzanie k rozpoznaniu svojej skutočnej podstaty</span>
+  </div>
+</body>
+</html>
