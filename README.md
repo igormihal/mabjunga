@@ -1,6 +1,6 @@
 # mabjunga.sk
 
-Jednostránkový web Mab Junga, beží na [igormihal.github.io/mabjunga](https://igormihal.github.io/mabjunga/).
+Jednostránkový web Mab Junga, beží na [mabjunga.sk](https://mabjunga.sk/) (GitHub Pages, doména je v súbore `CNAME`, DNS vo Websupporte).
 
 - `index.html`: celá stránka (Domov, Akcie, YouTube, Karty, Terapie, Referencie, O mne, Kontakt), rovnaká pre počítač aj mobil
 - `assets/web.css`, `assets/web.js`: vzhľad, menu a náhľad kariet
