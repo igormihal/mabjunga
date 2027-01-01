@@ -1,0 +1,28 @@
+# Akcia z formulára (issue) -> assets/akcie.json -> web.
+# Beží len pre majiteľa a spolupracovníkov repozitára, formuláre od cudzích ľudí sa ignorujú.
+name: Akcia na web
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened, deleted]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: akcia-${{ github.event.issue.number }}
+
+jobs:
+  akcia:
+    if: contains(fromJSON('["OWNER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow==11.3.0
+      - run: python3 .github/scripts/akcia.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CISLO: ${{ github.event.issue.number }}

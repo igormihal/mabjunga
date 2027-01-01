@@ -1,0 +1,83 @@
+[
+  {
+    "nazov": "V priestore bytia",
+    "podnadpis": "Celodenné stretnutie",
+    "termin": [
+      "16. 1. 2027, 9:30 – 17:00"
+    ],
+    "miesto": "Ivanka pri Dunaji",
+    "adresa": "Ivanka pri Dunaji, Slovensko",
+    "cena": "130 € (v cene je celodenné pohostenie, obed, káva a nápoje)",
+    "popis": [
+      "Pokoj je tvoj prirodzený stav… Navnímaj si, čo si… rozpoznaj, kým nie si…"
+    ],
+    "obrazok": "v-priestore-bytia.jpg",
+    "sirka": 1069,
+    "vyska": 1350,
+    "email": "mab.junga@gmail.com",
+    "koniec": "2027-01-16"
+  },
+  {
+    "nazov": "Bytie, si ty…",
+    "podnadpis": "Online sprevádzanie, žitie v priestore toho, kým si…",
+    "termin": [
+      "10 mesiacov, september – jún",
+      "2× za mesiac, utorky 19:00 – 21:00"
+    ],
+    "miesto": "Online cez Zoom",
+    "cena": "65 € mesačne",
+    "popis": [
+      "Rozkrývanie ilúzie mysle, zvedomenie a opustenie jej vzorcov, programov a presvedčení, uvoľňovanie traumy z tela, vnímanie svojej skutočnej podstaty, ktorá je celistvá, bez ohľadu na to, čo sa deje…",
+      "Platiť je možné po mesiaci alebo za celý kurz naraz."
+    ],
+    "viac": "sova/",
+    "uzavrete": true,
+    "obrazok": "bytie-si-ty.jpg",
+    "sirka": 1074,
+    "vyska": 900,
+    "email": "mab.junga@gmail.com",
+    "koniec": "2027-06-30"
+  },
+  {
+    "nazov": "Život v slobode a jednoduchosti – Praha",
+    "podnadpis": "Seminár, 3 víkendy od piatku do nedele, vhodné aj pre terapeutov",
+    "termin": [
+      "12. – 14. 2. 2027",
+      "19. – 21. 3. 2027",
+      "23. – 25. 4. 2027"
+    ],
+    "miesto": "Centrum Lotos, Staroměstské náměstí, Praha",
+    "adresa": "Centrum Lotos, Staroměstské náměstí, Praha",
+    "cena": "8400 Kč za 1 víkend",
+    "popis": [
+      "Rozkrývanie ilúzie mysle, rozpoznanie stotožnenia s naprogramovaným ja, zvedomenie a opustenie jeho programov a presvedčení, uvoľnenie traumy z tela, zvedomovacie konštalácie, žitie v priestore našej skutočnej podstaty…",
+      "Viac informácií dá organizátorka Veronika: prochazkova-v@email.cz. Otázky na Mab: +421 918 231 982."
+    ],
+    "obrazok": "zivot-v-slobode-praha.jpg",
+    "sirka": 1804,
+    "vyska": 1238,
+    "lenEmail": true,
+    "email": "prochazkova-v@email.cz",
+    "koniec": "2027-04-25"
+  },
+  {
+    "nazov": "Život v slobode a jednoduchosti – Bratislava",
+    "podnadpis": "Seminár, 3 víkendy, vhodné aj pre terapeutov",
+    "termin": [
+      "24. – 26. 9. 2027",
+      "22. – 24. 10. 2027",
+      "19. – 21. 11. 2027"
+    ],
+    "miesto": "Centrum U seba, Bratislava",
+    "adresa": "U SEBA, Súkennícka 4, Bratislava",
+    "cena": "300 € za každý cyklus",
+    "popis": [
+      "Rozkrývanie ilúzie mysle, rozpoznanie stotožnenia s naprogramovaným ja, zvedomovanie a rozpúšťanie vzorcov, programov a presvedčení, uvoľňovanie traumy z tela, zvedomovacie konštalácie, žitie v jednoduchosti a plnosti svojej skutočnej podstaty, ktorou sme…"
+    ],
+    "obrazok": "zivot-v-slobode-bratislava.jpg",
+    "sirka": 1804,
+    "vyska": 1238,
+    "email": "mab.junga@gmail.com",
+    "koniec": "2027-11-21"
+  }
+]

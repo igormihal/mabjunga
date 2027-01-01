@@ -1,0 +1,86 @@
+name: Nová akcia
+description: Pridá akciu na úvodnú stránku webu
+title: "Nová akcia"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vyplňte údaje a dole stlačte **Create**. Do pár minút bude akcia na webe. Všetko, čo sem napíšete, je verejné.
+  - type: input
+    id: nazov
+    attributes:
+      label: Názov akcie
+      placeholder: Život v slobode a jednoduchosti
+    validations:
+      required: true
+  - type: textarea
+    id: obrazok
+    attributes:
+      label: Obrázok pozvánky
+      description: Kliknite do poľa a obrázok sem pretiahnite, vložte alebo ho vyberte cez ikonu obrázka či spinky. Počkajte, kým sa nahrá.
+    validations:
+      required: true
+  - type: input
+    id: podnadpis
+    attributes:
+      label: Krátky podnadpis
+      placeholder: Seminár, 3 víkendy, vhodné aj pre terapeutov
+  - type: textarea
+    id: termin
+    attributes:
+      label: Termín
+      description: Ako sa má zobraziť na webe. Viac termínov píšte každý do nového riadku.
+      placeholder: "16. 1. 2027, 9:30 – 17:00"
+    validations:
+      required: true
+  - type: input
+    id: koniec
+    attributes:
+      label: Posledný deň akcie
+      description: Len jeden dátum. Po tomto dni akcia z webu sama zmizne.
+      placeholder: "16. 1. 2027"
+    validations:
+      required: true
+  - type: dropdown
+    id: kde
+    attributes:
+      label: Kde sa akcia koná
+      options:
+        - Na mieste
+        - Online
+    validations:
+      required: true
+  - type: input
+    id: adresa
+    attributes:
+      label: Adresa
+      description: Na webe z nej bude odkaz na Google Maps. Pri online akcii nechajte prázdne alebo napíšte napríklad Online cez Zoom.
+      placeholder: Centrum U seba, Súkennícka 4, Bratislava
+  - type: input
+    id: cena
+    attributes:
+      label: Cena
+      placeholder: 130 €
+  - type: textarea
+    id: popis
+    attributes:
+      label: Popis akcie
+      description: Odseky oddeľte prázdnym riadkom.
+    validations:
+      required: true
+  - type: dropdown
+    id: prihlasovanie
+    attributes:
+      label: Prihlasovanie
+      options:
+        - Google formulár
+        - E-mailom
+        - Zatvorené
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail na prihlášky
+      description: Len ak ste vybrali prihlasovanie e-mailom. Prázdne znamená mab.junga@gmail.com.
