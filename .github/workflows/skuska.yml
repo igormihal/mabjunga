@@ -1,0 +1,19 @@
+name: Skuska akcie
+on:
+  push:
+    branches: [skuska-akcie]
+permissions:
+  contents: write
+  issues: read
+  pages: write
+jobs:
+  skuska:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow==11.3.0
+      - run: python3 .github/scripts/skuska.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CISLO: '9999'
