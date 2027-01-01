@@ -31,6 +31,17 @@
     b.after(t);
   });
 
+  /* Tri najnovšie videá, zoznam raz za hodinu obnovuje .github/workflows/videa.yml */
+  fetch('assets/videa.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (videa) {
+    vsetky('.yt-video').forEach(function (a, i) {
+      var v = videa[i]; if (!v) return;
+      a.href = 'https://www.youtube.com/watch?v=' + v.id;
+      a.querySelector('img').src = 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg';
+      a.querySelector('b').textContent = v.nazov;
+      a.querySelector('small').textContent = v.datum.split('-').reverse().map(Number).join('. ');
+    });
+  }).catch(function () {});
+
   /* Zväčšenie ukážky karty */
   var nahlad = $('.nahlad'), obr = nahlad.querySelector('img');
   vsetky('.ukazka').forEach(function (u) {
