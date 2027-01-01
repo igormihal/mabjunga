@@ -42,15 +42,23 @@
     });
   }).catch(function () {});
 
-  /* Okienka Instagramu a Facebooku; Facebook potrebuje presnú šírku v adrese */
+  /* Okienka Instagramu a Facebooku; z Mety sa nič nenačíta, kým návštevník nestlačí tlačidlo.
+     Facebook potrebuje presnú šírku v adrese. */
   function okienka() {
+    if (!$('.okienka.nacitane')) return;
     vsetky('.okienko iframe').forEach(function (f) {
       var src = f.dataset.src, sirka = f.parentNode.clientWidth;
       if (f.closest('.okienko-fb')) src += '&width=' + sirka + '&height=600';
       if (f.getAttribute('src') !== src) f.src = src;
     });
   }
-  var cakaj; addEventListener('resize', function () { clearTimeout(cakaj); cakaj = setTimeout(okienka, 400); }); okienka();
+  var cakaj; addEventListener('resize', function () { clearTimeout(cakaj); cakaj = setTimeout(okienka, 400); });
+  vsetky('.suhlas button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $('.okienka').classList.add('nacitane'); okienka();
+      b.closest('.okienko').querySelector('iframe').focus({ preventScroll: true });
+    });
+  });
 
   /* Zväčšenie ukážky karty */
   var nahlad = $('.nahlad'), obr = nahlad.querySelector('img');

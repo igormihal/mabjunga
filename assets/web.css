@@ -159,6 +159,11 @@ footer a{color:var(--hneda)}
 .okienko-fb{max-width:500px;margin:0 auto}
 .okienko-fb iframe{width:100%;height:600px}
 .okienka p{margin:16px 0 0;text-align:center}
+.suhlas{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:300px;padding:28px;text-align:center}
+.suhlas button{padding:14px 28px;border:0;border-radius:50px;background:var(--hneda);color:#fff;font:700 17px/1.3 montserrat,Arial,sans-serif;cursor:pointer}
+.suhlas button:hover{background:var(--zlata)}
+.suhlas small{max-width:340px;font-size:14px;line-height:1.5;color:#6b5a4a}
+.okienka:not(.nacitane) iframe,.nacitane .suhlas{display:none}
 @media (max-width:750px){
 .okienka{grid-template-columns:minmax(0,1fr)}
   body{font-size:16px}
