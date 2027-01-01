@@ -78,23 +78,5 @@
     "vyska": 1238,
     "email": "mab.junga@gmail.com",
     "koniec": "2027-11-21"
-  },
-  {
-    "issue": 1,
-    "nazov": "Skúšobná akcia",
-    "podnadpis": "",
-    "termin": [
-      "1. 2. 2027, 10:00 – 12:00"
-    ],
-    "miesto": "Online cez Zoom",
-    "cena": "",
-    "popis": [
-      "Druhá úprava popisu."
-    ],
-    "koniec": "2027-02-01",
-    "email": "mab.junga@gmail.com",
-    "sirka": 1400,
-    "vyska": 727,
-    "obrazok": "akcia-1-aee9fb7d.jpg"
   }
 ]
